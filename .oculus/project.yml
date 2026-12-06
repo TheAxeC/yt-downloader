@@ -9,6 +9,10 @@ next: ""
 links: []
 code_availability:
   status: deposited
+  visibility: public
   url: "https://github.com/TheAxeC/yt-downloader"
+  repo: yt-downloader
+  description: "Download and track YouTube playlists and channels from a YAML file with yt-dlp, with per-playlist archives and a review queue for flagged playlists."
+  topics: [cli, downloader, playlist, python, youtube, yt-dlp]
 reproduced:
   status: none
